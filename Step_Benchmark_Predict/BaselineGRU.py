@@ -1,0 +1,18 @@
+import torch.nn as nn
+
+
+class LSTMmodel(nn.Module):
+    def __init__(self, input_size, hidden_size=128, output_size=3, num_layers=1, dropout=0.2):
+        super().__init__()
+        self.gru = nn.GRU(
+            input_size=input_size,
+            hidden_size=hidden_size,
+            num_layers=num_layers,
+            dropout=dropout if num_layers > 1 else 0,
+            batch_first=True
+        )
+        self.fc = nn.Linear(hidden_size, output_size)
+
+    def forward(self, x):
+        gru_out, _ = self.gru(x)  # [B, T, H]
+        return self.fc(gru_out)  # [B, T, O]

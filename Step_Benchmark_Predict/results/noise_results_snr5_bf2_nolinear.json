@@ -1,0 +1,252 @@
+{
+  "config": {
+    "snr_db_list": [
+      40.0,
+      30.0,
+      20.0,
+      10.0,
+      5.0
+    ],
+    "seeds": [
+      9,
+      66,
+      108,
+      88,
+      52
+    ],
+    "epochs": 800,
+    "alpha": 0.85,
+    "forget_bias": 2.0,
+    "noise_seed": 12345,
+    "noise_on": "input+output",
+    "data": "Nolinear STEP"
+  },
+  "results": [
+    {
+      "snr_db": 5.0,
+      "seed": 9,
+      "train_r2": null,
+      "train_rmse_avg": null,
+      "train_mae_avg": null,
+      "train_nrmse_avg": null,
+      "train_freq_err_avg": null,
+      "train_avg_abs_db_avg": null,
+      "test_r2": null,
+      "test_rmse_avg": null,
+      "test_rmse": [
+        null,
+        null,
+        null
+      ],
+      "test_mae_avg": null,
+      "test_mae": [
+        null,
+        null,
+        null
+      ],
+      "test_nrmse_avg": null,
+      "test_nrmse": [
+        null,
+        null,
+        null
+      ],
+      "test_freq_err_avg": null,
+      "test_freq_err": [
+        null,
+        null,
+        null
+      ],
+      "test_avg_abs_db_avg": null,
+      "test_avg_abs_db": [
+        null,
+        null,
+        null
+      ],
+      "model_path": "results\\saved_models\\noise_snr5_bf2_seed_9_nolinear.pt"
+    },
+    {
+      "snr_db": 5.0,
+      "seed": 66,
+      "train_r2": 0.7577106952667236,
+      "train_rmse_avg": 0.07937058061361313,
+      "train_mae_avg": 0.06346984207630157,
+      "train_nrmse_avg": 0.07937058061361313,
+      "train_freq_err_avg": 7.984406426188971,
+      "train_avg_abs_db_avg": 14.373190626492274,
+      "test_r2": 0.6719473004341125,
+      "test_rmse_avg": 0.08274804800748825,
+      "test_rmse": [
+        0.0757661834359169,
+        0.08943717926740646,
+        0.08304078876972198
+      ],
+      "test_mae_avg": 0.06631117314100266,
+      "test_mae": [
+        0.06104598566889763,
+        0.07139528542757034,
+        0.06649225205183029
+      ],
+      "test_nrmse_avg": 0.10016892105340958,
+      "test_nrmse": [
+        0.1092497780919075,
+        0.09021572023630142,
+        0.1010412648320198
+      ],
+      "test_freq_err_avg": 7.461728642732869,
+      "test_freq_err": [
+        6.309592480434973,
+        8.519013653556147,
+        7.556579794207487
+      ],
+      "test_avg_abs_db_avg": 13.67202144970762,
+      "test_avg_abs_db": [
+        11.560105027220233,
+        13.912886514443496,
+        15.54307280745913
+      ],
+      "model_path": "results\\saved_models\\noise_snr5_bf2_seed_66_nolinear.pt"
+    },
+    {
+      "snr_db": 5.0,
+      "seed": 108,
+      "train_r2": 0.7585037350654602,
+      "train_rmse_avg": 0.07924123108386993,
+      "train_mae_avg": 0.06332991272211075,
+      "train_nrmse_avg": 0.07924123108386993,
+      "train_freq_err_avg": 7.980439717805226,
+      "train_avg_abs_db_avg": 14.224503585737056,
+      "test_r2": 0.6975528597831726,
+      "test_rmse_avg": 0.08003181964159012,
+      "test_rmse": [
+        0.06929094344377518,
+        0.08976435661315918,
+        0.081040158867836
+      ],
+      "test_mae_avg": 0.06388017535209656,
+      "test_mae": [
+        0.055537473410367966,
+        0.07156774401664734,
+        0.06453530490398407
+      ],
+      "test_nrmse_avg": 0.09635520726442337,
+      "test_nrmse": [
+        0.09991291165351868,
+        0.09054575115442276,
+        0.09860696643590927
+      ],
+      "test_freq_err_avg": 7.436085156005512,
+      "test_freq_err": [
+        6.261530337089708,
+        8.523041195653093,
+        7.523683935273735
+      ],
+      "test_avg_abs_db_avg": 14.02410577305344,
+      "test_avg_abs_db": [
+        12.16289771369228,
+        13.978943749420523,
+        15.930475856047519
+      ],
+      "model_path": "results\\saved_models\\noise_snr5_bf2_seed_108_nolinear.pt"
+    },
+    {
+      "snr_db": 5.0,
+      "seed": 88,
+      "train_r2": 0.7587895393371582,
+      "train_rmse_avg": 0.07919556647539139,
+      "train_mae_avg": 0.0632774606347084,
+      "train_nrmse_avg": 0.07919556647539139,
+      "train_freq_err_avg": 7.966077934826504,
+      "train_avg_abs_db_avg": 14.198284150443286,
+      "test_r2": 0.6920773386955261,
+      "test_rmse_avg": 0.08088752627372742,
+      "test_rmse": [
+        0.06706016510725021,
+        0.08903326839208603,
+        0.08656913787126541
+      ],
+      "test_mae_avg": 0.06469747424125671,
+      "test_mae": [
+        0.05357956513762474,
+        0.07113858312368393,
+        0.06937428563833237
+      ],
+      "test_nrmse_avg": 0.09727966785430908,
+      "test_nrmse": [
+        0.09669627994298935,
+        0.08980829268693924,
+        0.10533444583415985
+      ],
+      "test_freq_err_avg": 7.453461109236567,
+      "test_freq_err": [
+        6.2455733499739985,
+        8.525891329816899,
+        7.588918647918804
+      ],
+      "test_avg_abs_db_avg": 14.164611986923589,
+      "test_avg_abs_db": [
+        12.42220084875059,
+        14.294114455894505,
+        15.777520656125676
+      ],
+      "model_path": "results\\saved_models\\noise_snr5_bf2_seed_88_nolinear.pt"
+    },
+    {
+      "snr_db": 5.0,
+      "seed": 52,
+      "train_r2": 0.7583315968513489,
+      "train_rmse_avg": 0.07926520705223083,
+      "train_mae_avg": 0.0633043497800827,
+      "train_nrmse_avg": 0.07926520705223083,
+      "train_freq_err_avg": 7.975366911392448,
+      "train_avg_abs_db_avg": 14.250023880874968,
+      "test_r2": 0.6985504031181335,
+      "test_rmse_avg": 0.08010544627904892,
+      "test_rmse": [
+        0.06743888556957245,
+        0.09072907269001007,
+        0.08214836567640305
+      ],
+      "test_mae_avg": 0.0640905424952507,
+      "test_mae": [
+        0.05392269045114517,
+        0.07248905301094055,
+        0.06585987657308578
+      ],
+      "test_nrmse_avg": 0.096238873898983,
+      "test_nrmse": [
+        0.09724237024784088,
+        0.09151886403560638,
+        0.09995539486408234
+      ],
+      "test_freq_err_avg": 7.432558835829231,
+      "test_freq_err": [
+        6.246188531349683,
+        8.533218078122482,
+        7.51826989801553
+      ],
+      "test_avg_abs_db_avg": 14.362360575007514,
+      "test_avg_abs_db": [
+        12.341628026532279,
+        13.670243149612142,
+        17.075210548878125
+      ],
+      "model_path": "results\\saved_models\\noise_snr5_bf2_seed_52_nolinear.pt"
+    }
+  ],
+  "summary": {
+    "snr_db": 5.0,
+    "n": 4,
+    "test_r2_mean": 0.6900319755077362,
+    "test_r2_std": 0.012387712895265711,
+    "test_rmse_mean": 0.08094321005046368,
+    "test_rmse_std": 0.0012639912114923955,
+    "test_mae_mean": 0.06474484130740166,
+    "test_mae_std": 0.001100211070924253,
+    "test_nrmse_mean": 0.09751066751778126,
+    "test_nrmse_std": 0.0018323227617890315,
+    "test_freq_err_mean": 7.445958435951044,
+    "test_freq_err_std": 0.013928633202605229,
+    "test_avg_abs_db_mean": 14.055774946173042,
+    "test_avg_abs_db_std": 0.291038331852628
+  }
+}
